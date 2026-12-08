@@ -107,7 +107,7 @@ They don't work in Lara's Home, in cutscenes or on the title screen.
 
 - The PC version of Tomb Raider has 9 music tracks (the menu theme, the ambient themes and the cutscenes); the
   in-level music of the PlayStation version was never part of it.
-- Large, busy areas may run below 60 FPS.
+- Large, busy areas may run a bit below 60 FPS.
 - If the game crashes, a `crash_log.txt` file is created in the `Tomb Raider 1` folder - please attach it to
   your report. The game's log is in `log.txt`, in the same folder.
 
