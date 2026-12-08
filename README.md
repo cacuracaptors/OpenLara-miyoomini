@@ -30,7 +30,7 @@ rebuilt for it: precise, perspective-correct and spread over both CPU cores. Thi
 - An in-game help screen listing the Miyoo Mini Plus buttons
 - Set Controls with the Miyoo Mini Plus button names (the L2/R2 sidesteps follow the Walk and Left/Right buttons)
 - Lara's Home narration, as in the PC game
-- 45 to 60 FPS
+- Steady 60 FPS
 
 ## Installation
 
